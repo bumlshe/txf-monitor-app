@@ -3,7 +3,6 @@ name: Daily WTX E-12-1 Strategy LINE Push
 on:
   schedule:
     - cron: '37 7 * * 1-5'
-    - cron: '12 8 * * 1-5'
   workflow_dispatch:
 
 permissions:
